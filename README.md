@@ -1,3 +1,3 @@
-#PIPEline VISualiser
+# Demo
 
 ![demo gif](demo.gif)
