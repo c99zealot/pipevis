@@ -232,6 +232,8 @@ int main(void) {
                         fflush(stdout);
                         frames_drawn = 0;
                 }
+
+                usleep(16000);
         }
 
         glfwTerminate();
